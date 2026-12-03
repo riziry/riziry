@@ -1,23 +1,77 @@
-<h1 align=center>Hi!, こんにちは！ 👋</h1>
 
-## Welcome to my github! I'm Iqi
-## Student at Telkom University, Interested with Deep Learning, NLP, pygame, and Cyber Security
+# Hey, I'm Iqi.
 
+### 好奇心は止まらない。
+*Curiosity never stops.*
 
+<p align="center">
+  <img align="center" src="https://raw.githubusercontent.com/riziry/riziry/master/git.gif" width="300" />
+</p>
 
-<img align='center' src='https://raw.githubusercontent.com/riziry/riziry/master/git.gif' width='300"'>
+I'm a developer, independent builder, and professional overthinker from Indonesia.
 
-<div><p>Currently Learn about python,go and Cyber Security: </p></div>
+I enjoy understanding how things work under the hood, figuring out why they don't work as expected, and occasionally deciding that building an alternative is easier than accepting the problem.
 
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=riziry&repo=MeLearningHelloWorld&theme=darcula)](https://github.com/riziry/MeLearningHelloWorld)
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=riziry&repo=CyberSec&theme=darcula)](https://github.com/riziry/CyberSec)
+My interests sit somewhere between **software engineering, systems, hardware, and a little bit of controlled chaos.**
 
+- Currently building: **AETHER** — open-source acoustic measurement and analysis software.
+- Interested in: Systems programming, desktop applications, audio engineering, hardware, and developer tools.
+- Daily driver: Linux (Arch + Hyprland). Windows when the software refuses to cooperate.
+- Philosophy: Understand the problem before choosing the technology.
+- Long-term goal: Build useful products, learn relentlessly, and turn ideas into real things.
 
-<br />
+### What I'm working on
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=riziry&layout=compact&theme=darcula)](https://github.com/riziry/github-readme-stats)
+| Project | What is it? |
+|:--|:--|
+| [AETHER](https://github.com/riziry/Aether) | Open-source acoustic measurement and analysis software |
+| [ControlHub](https://github.com/riziry/ControlHub) | An alternative control center for Clevo-based laptops |
+| [DynamicIsland](https://github.com/riziry/DynamicIsland) | A customizable desktop companion for Windows |
+| [Timeless65Studio](https://github.com/riziry/Timeless65Studio) | An alternative configuration studio for the Timeless65 keyboard |
 
-<div><p>My profile overview: </p></div>
+### My toolbox
 
-![riziry's github stats](https://github-readme-stats.vercel.app/api?username=riziry&show_icons=true&theme=darcula)
+**Languages & Development**
 
+`C++` · `C#` · `TypeScript` · `JavaScript` · `Python`
+
+**Frameworks & Technologies**
+
+`Next.js` · `React` · `Qt` · `.NET` · `Supabase`
+
+**Environments**
+
+`Arch Linux` · `Hyprland` · `Windows` · `Git`
+
+*I don't collect programming languages. I collect problems that require learning new ones.*
+
+### Beyond the code
+
+- Audio enthusiast — fascinated by sound systems, acoustics, and signal processing.
+- Linux enjoyer — I like having control over my machine, not the other way around.
+- Curious about the low-level stuff — protocols, hardware communication, system internals, and reverse engineering.
+- UI enthusiast — functionality matters, but ugly software is a solvable problem too.
+- Sometimes I spend three days automating something that takes five minutes. Worth it? Probably not. Fun? Absolutely.
+
+---
+
+### GitHub activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=riziry&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=riziry&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=riziry&theme=tokyonight&hide_border=true" width="70%" />
+</p>
+
+---
+
+<p align="center">
+  <i>「作って、壊して、理解する。」</i>
+  <br/>
+  Build it. Break it. Understand it.
+  <br/><br/>
+  まだまだこれから。
+</p>
