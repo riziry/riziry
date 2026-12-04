@@ -13,7 +13,7 @@ I enjoy understanding how things work under the hood, figuring out why they don'
 
 My interests sit somewhere between **software engineering, systems, hardware, and a little bit of controlled chaos.**
 
-- Currently building: **AETHER** — open-source acoustic measurement and analysis software.
+- Currently building: **AETHER** - open-source acoustic measurement and analysis software.
 - Interested in: Systems programming, desktop applications, audio engineering, hardware, and developer tools.
 - Daily driver: Linux (Arch + Hyprland). Windows when the software refuses to cooperate.
 - Philosophy: Understand the problem before choosing the technology.
