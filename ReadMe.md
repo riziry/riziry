@@ -1,12 +1,12 @@
 
+
 # Hey, I'm Iqi.
 
 ### 好奇心は止まらない。
+
 *Curiosity never stops.*
 
-<p align="center">
-  <img align="center" src="https://raw.githubusercontent.com/riziry/riziry/master/git.gif" width="300" />
-</p>
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/riziry/riziry/master/git.gif](https://raw.githubusercontent.com/riziry/riziry/master/git.gif)" width="300" alt="My original GitHub GIF" /> \</p>
 
 I'm a developer, independent builder, and professional overthinker from Indonesia.
 
@@ -22,11 +22,11 @@ My interests sit somewhere between **software engineering, systems, hardware, an
 
 ### What I'm working on
 
-| Project | What is it? |
-|:--|:--|
-| [AETHER](https://github.com/riziry/Aether) | Open-source acoustic measurement and analysis software |
-| [ControlHub](https://github.com/riziry/ControlHub) | An alternative control center for Clevo-based laptops |
-| [DynamicIsland](https://github.com/riziry/DynamicIsland) | A customizable desktop companion for Windows |
+| Project                                                        | What is it?                                                     |
+| :------------------------------------------------------------- | :-------------------------------------------------------------- |
+| [AETHER](https://github.com/riziry/Aether)                     | Open-source acoustic measurement and analysis software          |
+| [ControlHub](https://github.com/riziry/ControlHub)             | An alternative control center for Clevo-based laptops           |
+| [DynamicIsland](https://github.com/riziry/DynamicIsland)       | A customizable desktop companion for Windows                    |
 | [Timeless65Studio](https://github.com/riziry/Timeless65Studio) | An alternative configuration studio for the Timeless65 keyboard |
 
 ### My toolbox
@@ -57,21 +57,21 @@ My interests sit somewhere between **software engineering, systems, hardware, an
 
 ### GitHub activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=riziry&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=riziry&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=riziry&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=riziry\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" height="165" alt="GitHub Stats" />
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=riziry&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=riziry\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" alt="Top Languages" />
+\</p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=riziry&theme=tokyonight&hide_border=true" width="70%" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=riziry&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=riziry\&theme=tokyonight\&hide_border=true)" width="70%" alt="GitHub Streak" />
+\</p>
 
 ---
 
-<p align="center">
-  <i>「作って、壊して、理解する。」</i>
-  <br/>
-  Build it. Break it. Understand it.
-  <br/><br/>
-  まだまだこれから。
-</p>
+\<p align="center">
+&#x20; \<i>「作って、壊して、理解する。」\</i>
+&#x20; \<br/>
+&#x20; Build it. Break it. Understand it.
+&#x20; \<br/>\<br/>
+&#x20; まだまだこれから。
+\</p>
